@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="20" fill="#050505"/>
+  <path d="M22 35 L30 17 L43 30 L50 12 L57 30 L70 17 L78 35"
+        fill="none" stroke="#e9c66b" stroke-width="4"/>
+  <text x="50" y="73" text-anchor="middle"
+        font-size="43" font-family="Georgia"
+        font-weight="bold" fill="#fff0b5">27</text>
+</svg>
